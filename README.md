@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm VIVEK
 
-<!--
-**VivekSharma5206/VivekSharma5206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year B.Tech student in Electronics and Communication Engineering at IIIT Delhi.
 
-Here are some ideas to get you started:
+I'm interested in Digital VLSI Design, Computer Architecture,
+RTL Design, FPGA-based Systems, and Hardware–Software Co-design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Interests
+
+- CMOS Circuit Design and Standard Cell Characterization
+- RTL Design and FPGA Implementation
+- Processor Microarchitecture and Memory Systems
+- Hardware Acceleration and SoC Integration
+- ASIC Design Flow and EDA Tools
+
+## Languages & Tools
+
+**Languages:** Verilog, C, C++, Python, Tcl, Bash, RISC-V Assembly
+
+**EDA Tools:** Cadence Virtuoso, Eldo, Calibre, Xilinx Vivado,
+Yosys, OpenSTA, Icarus Verilog, GTKWave
+
+**Architecture & Systems:** ChampSim, gem5, Zynq SoC,
+AXI DMA, Linux, Git
+
+## Currently Learning
+
+- End-to-end RTL-to-GDSII Design Flow
+- Logic Synthesis and Static Timing Analysis
+- ASIC Physical Design
+
+## Connect with Me
+
+- [LinkedIn](www.linkedin.com/in/vivek-sharma-319854314)
+- Email: vivek24626@iiitd.ac.in
