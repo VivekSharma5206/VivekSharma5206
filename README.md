@@ -31,5 +31,5 @@ AXI DMA, Linux, Git
 
 ## Connect with Me
 
-- [LinkedIn](www.linkedin.com/in/vivek-sharma-319854314)
+- [LinkedIn](https://www.linkedin.com/in/vivek-sharma-319854314/)
 - Email: vivek24626@iiitd.ac.in
